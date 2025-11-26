@@ -1,53 +1,61 @@
 <!DOCTYPE html>
 <html lang="en">
   <head>
+   
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>PORTFOLIO</title>
-    <link
-      rel="icon"
+    <link rel="stylesheet" href="style.css">
+       <link rel="stylesheet" href="style.css">
+      <rel="icon"
       type="image/x-icon"
-      href="https://png.pngtree.com/png-clipart/20190630/original/pngtree-vector-portfolio-icon-png-image_4171290.jpg"
-    />
+      href="https://png.pngtree.com/png-clipart/20190630/original/pngtree-vector-portfolio-icon-png-image_4171290.jpg"/>
   </head>
+  <div class="navvvbar">
     <header>
-     <title>portfolio</title>
-      <h1> <b> <i>
-      <ul>
-        <li>
+     <h1 style="color: cornflowerblue; text-align: center">PORTFOLIO</h1> 
+     
+      <h1>  <i>
+      <ul id="navbar">
+        <button> <li>
           <a href="#work">work</a>
-        </li>
-        <li>
+        </li></button>
+         
+        <button><li>
           <a href="#">home</a>
-        </li>
-        <li>
-          <a href="#resume">resume</a>
-        </li>
-        <li>
+        </li> </button>
+         
+         <button><li>
+         <a href="#resume">resume</a>
+        </li></button>
+       <button> <li>
           <a href="#contact">contact</a>
-        </li>
+        </li></button>
       </ul>
-    </b> </i> </h1>
+    </i> </h1>
     </header>
     <br>
     <hr>
-    <hr>
+    <hr></div>
 <main> 
   <!--------------------------------work section----------------------------->
-  <section id="work"><ul>
-  <h1>work</h1>
+
+ <h1 id="work">work</h1>
    <img src="https://cdn-icons-png.freepik.com/512/686/686165.png" alt="work image" width="600" height="400">
-   <li style="color:crimson">
+   
     
-    <h2> <i> Lorem ipsum dolor sit amet consectetur adipisicing elit. Nesciunt molestiae dolores voluptatibus pariatur iure odit, maxime d
+    <p> Lorem ipsum dolor sit amet consectetur adipisicing elit. Nesciunt molestiae dolores voluptatibus pariatur iure odit, maxime d
       olorem veritatis blanditiis eveniet eaque? Officia accusantium tempora, corporis optio possimus neque quos alias!
     Quisquam, nobis? Velit enim quo reprehenderit harum assumenda eum ex ratione voluptatem cupiditate reici
     endis, ipsa saepe minima obcaecati, libero maxime consequuntur dicta repellendus perferendis delectus facilis? Voluptate eum culpa sunt.
     Nobis pariatur sint libero tempore ullam sapiente ea a laborum debitis, dignissimos temporibus reprehenderit. Dolorem corrupti alias 
-    accusantium sequi ducimus ullam fugit quam maxime omnis. Labore eligendi minus id error?</i></h2></li>
+    accusantium sequi ducimus ullam fugit quam maxime omnis. Labore eligendi minus id error?</p>
     <hr>
     <hr>
-   <li> <iframe width="853" height="480" src="https://www.youtube.com/embed/q3yFo-t1ykw" title="تعلم html
+   <iframe width="853" height="480" src="https://www.youtube.com/embed/q3yFo-t1ykw" title="تعلم html
      في فيديو واحد فقط | كورس html كامل للمبتدئين" frameborder="0" allow="accelerometer; autoplay; clipboard-write; 
      encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe> </li>
      <h2 style="color: crimson;"><li><p><b><i>Lorem ipsum dolor sit amet consectetur adipisicing elit. Ratione sint non eligendi explicabo cumque fugiat quaerat in incidunt
@@ -60,9 +68,9 @@
 <hr>
 <hr>
   <!---------------------------------- section resume-------------------------->
-    <h1 style="text-decoration: underline;">resume</h1>
+   <h1 style="text-decoration: underline;">resume</h1> 
   <section id="resume">
-<h2 style="color: crimson;"><p>Lorem, ipsum dolor sit amet  consectsetur adipisicing elit. Quidem culpa sunt 
+<h2 style="color: crimson;"><p>Lorem, aaipsum dolor sit amet  consectsetur adipisicing elit. Quidem culpa sunt 
   repellendus, consequatur, modi doloribus, nemo atque ducimus magni recusanda
   e deleniti obcaecati ab accusamus eos hic excepturi quas unde dolorem.
 Totam animi non quae ipsum atque aspernatur. Amet maiores corrupti pariat
@@ -71,7 +79,8 @@ que harum voluptatem voluptates modi iste, vitae itaque at. Voluptatem.
 Ut neque aliquid vitae nobis. Eaque vel odit alias veritatis aspernatur, pari
 atur tenetur possimus, voluptate quos rerum voluptates sapiente ullam aliqua
 m perferendis porro dolorem dolor id culpa nesciunt quam aliquid.</p></h2>
-<table border="2">
+<li><h1>table</h1></li>
+<table border="2" id="table">
 <tr> 
   <th>education</th>
   <th>experience</th>
@@ -89,21 +98,32 @@ m perferendis porro dolorem dolor id culpa nesciunt quam aliquid.</p></h2>
 <!---------------------------------- contact section-------------------------->
 <h1 style="text-decoration:dashed ;">contact</h1>
 <section id="contact">
+  <div class="end">
   <br>
-  <input type="email" placeholder="email@.com">
+  <h3><b>for your login :</b></h3>
+  <label for="email">enter your email:</label>
+  <input id="email" type="email" placeholder="email@.com">
   <br><br><br>
-  <input type="password" placeholder="password">
-  <br><br><br>
+  <label for="password">enter your password:</label>
+  <input id="password" type="password" placeholder="password">
+  <br><br>
+  <texarea>comment</texarea>
+  <br><br>
   <button>send</button>
   <br><br><br>
 </section>
-    </main>
+    </div></main>
     <footer>
-      <input type="date" name="semi" id="#work">
-    </footer>
-    <br><br><br>
-    <!--------------------------------new sec------------------------------------>
-    <section id="new sec"></section>
-    </section>
+      <hr>
+      <hr>
+    
+    <h3> &copy; 2025 portfolio page </h3>
+    <h1><a href="./index.html" target="_blank"> visit our site</a></h1>
+    </footer><hr>
+    <hr>
+ <!--------------------------------new sec------------------------------------>
+    <section id="new sec">
+      <h1 align="center" style="color: aliceblue;">loading...</h1>
+     </section>
   </body>
 </html>
